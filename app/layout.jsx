@@ -956,6 +956,70 @@ export const metadata = {
     'plumbing seo murfreesboro',
     'electrician seo mcallen',
     'home services seo gainesville',
+    // --- New high-value keyword gaps (Dec 2026 audit #9) ---
+    // Crawl space & moisture control
+    'crawl space encapsulation seo',
+    'crawl space seo',
+    'crawl space repair seo',
+    'crawl space vapor barrier seo',
+    // Florida wind mitigation & impact
+    'wind mitigation seo',
+    'wind mitigation inspection seo',
+    'hurricane shutter seo',
+    'storm shutter seo',
+    'impact window seo',
+    // Skylight installation
+    'skylight installation seo',
+    'skylight contractor seo',
+    // Drywall finishing & texture
+    'drywall finishing seo',
+    'drywall texturing seo',
+    // Roof cleaning (high-volume niche)
+    'roof cleaning seo',
+    'roof washing seo',
+    'roof soft wash seo',
+    // Tree care service-line depth
+    'tree trimming seo',
+    'tree pruning seo',
+    'stump grinding seo',
+    // Lawn care recurring
+    'lawn maintenance seo',
+    'lawn mowing seo',
+    // Chimney service-line depth
+    'chimney liner seo',
+    'chimney relining seo',
+    'chimney cap installation seo',
+    // Paver / hardscape depth
+    'paver installation seo',
+    'paver driveway seo',
+    'paver patio seo',
+    'pavers contractor seo',
+    // Bathroom & kitchen depth
+    'bathroom tile seo',
+    'bathroom vanity installation seo',
+    // Siding material-specific depth
+    'vinyl siding seo',
+    'fiber cement siding seo',
+    'hardie board siding seo',
+    // Plumbing service depth
+    'tankless water heater installation seo',
+    'window well installation seo',
+    // New geo city keyword gaps (Dec 2026 audit #9)
+    'contractor seo norfolk',
+    'contractor seo aurora',
+    'contractor seo glendale',
+    'contractor seo hialeah',
+    'contractor seo chandler',
+    'contractor seo lincoln',
+    'contractor seo st. paul',
+    'contractor seo plano',
+    'contractor seo henderson',
+    'contractor seo jersey city',
+    'roofing seo norfolk',
+    'hvac seo aurora',
+    'plumbing seo glendale',
+    'electrician seo chandler',
+    'home services seo jersey city',
   ],
   authors: [{ name: 'JZ Smart Media', url: siteUrl }],
   creator: 'JZ Smart Media',
@@ -1117,6 +1181,17 @@ const jsonLd = [
       { '@type': 'City', name: 'Modesto', sameAs: 'https://en.wikipedia.org/wiki/Modesto,_California' },
       { '@type': 'City', name: 'McAllen', sameAs: 'https://en.wikipedia.org/wiki/McAllen,_Texas' },
       { '@type': 'City', name: 'Gainesville', sameAs: 'https://en.wikipedia.org/wiki/Gainesville,_Florida' },
+      // New geo cities (Dec 2026 audit #9)
+      { '@type': 'City', name: 'Norfolk', sameAs: 'https://en.wikipedia.org/wiki/Norfolk,_Virginia' },
+      { '@type': 'City', name: 'Aurora', sameAs: 'https://en.wikipedia.org/wiki/Aurora,_Colorado' },
+      { '@type': 'City', name: 'Glendale', sameAs: 'https://en.wikipedia.org/wiki/Glendale,_Arizona' },
+      { '@type': 'City', name: 'Hialeah', sameAs: 'https://en.wikipedia.org/wiki/Hialeah,_Florida' },
+      { '@type': 'City', name: 'Chandler', sameAs: 'https://en.wikipedia.org/wiki/Chandler,_Arizona' },
+      { '@type': 'City', name: 'Lincoln', sameAs: 'https://en.wikipedia.org/wiki/Lincoln,_Nebraska' },
+      { '@type': 'City', name: 'St. Paul', sameAs: 'https://en.wikipedia.org/wiki/Saint_Paul,_Minnesota' },
+      { '@type': 'City', name: 'Plano', sameAs: 'https://en.wikipedia.org/wiki/Plano,_Texas' },
+      { '@type': 'City', name: 'Henderson', sameAs: 'https://en.wikipedia.org/wiki/Henderson,_Nevada' },
+      { '@type': 'City', name: 'Jersey City', sameAs: 'https://en.wikipedia.org/wiki/Jersey_City,_New_Jersey' },
     ],
     serviceType: [
       'Contractor SEO Agency',
@@ -1568,6 +1643,38 @@ const jsonLd = [
       'Contractor SEO Modesto',
       'Contractor SEO McAllen',
       'Contractor SEO Gainesville',
+      // New service types from Dec 2026 audit #9
+      'Crawl Space Encapsulation SEO',
+      'Crawl Space Repair SEO',
+      'Wind Mitigation Inspection SEO',
+      'Hurricane Shutter SEO',
+      'Impact Window SEO',
+      'Skylight Installation SEO',
+      'Roof Cleaning SEO',
+      'Roof Washing SEO',
+      'Tree Trimming SEO',
+      'Tree Pruning SEO',
+      'Stump Grinding SEO',
+      'Lawn Maintenance SEO',
+      'Chimney Liner SEO',
+      'Chimney Relining SEO',
+      'Paver Installation SEO',
+      'Paver Patio SEO',
+      'Pavers Contractor SEO',
+      'Vinyl Siding SEO',
+      'Fiber Cement Siding SEO',
+      'Hardie Board Siding SEO',
+      'Tankless Water Heater Installation SEO',
+      'Contractor SEO Norfolk',
+      'Contractor SEO Aurora',
+      'Contractor SEO Glendale',
+      'Contractor SEO Hialeah',
+      'Contractor SEO Chandler',
+      'Contractor SEO Lincoln',
+      'Contractor SEO St. Paul',
+      'Contractor SEO Plano',
+      'Contractor SEO Henderson',
+      'Contractor SEO Jersey City',
     ],
     knowsAbout: [
       'Contractor SEO',
@@ -1756,6 +1863,25 @@ const jsonLd = [
       'Contractor SEO Provo',
       'Contractor SEO Montgomery',
       'Contractor SEO McAllen',
+      // New knowledge areas from Dec 2026 audit #9
+      'Crawl Space Encapsulation SEO',
+      'Wind Mitigation Inspection SEO',
+      'Impact Window SEO',
+      'Skylight Installation SEO',
+      'Roof Cleaning SEO',
+      'Tree Trimming SEO',
+      'Stump Grinding SEO',
+      'Lawn Maintenance SEO',
+      'Chimney Liner SEO',
+      'Paver Installation SEO',
+      'Vinyl Siding SEO',
+      'Fiber Cement Siding SEO',
+      'Tankless Water Heater Installation SEO',
+      'Contractor SEO Norfolk',
+      'Contractor SEO Aurora',
+      'Contractor SEO Chandler',
+      'Contractor SEO St. Paul',
+      'Contractor SEO Henderson',
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
@@ -1861,6 +1987,17 @@ const jsonLd = [
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Cabinet Maker SEO, Custom Cabinet Maker SEO, Closet Organizer SEO, Closet Organization SEO, Closet Company SEO, Epoxy Garage Floor SEO, Garage Floor Coating SEO & Garage Floor Epoxy Marketing — Interior Specialty Trade Digital Marketing' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Hardscape Lighting SEO, Outdoor Lighting Contractor SEO, Landscape Lighting SEO, Mulch Delivery SEO, Egress Window SEO & Egress Window Contractor SEO — Outdoor & Specialty Contractor Niche SEO' } },
         { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Contractor SEO Cape Coral, Contractor SEO Provo, Contractor SEO Murfreesboro, Contractor SEO Macon, Contractor SEO Montgomery, Contractor SEO Shreveport, Contractor SEO Rockford, Contractor SEO Modesto, Contractor SEO McAllen & Contractor SEO Gainesville — National Expansion Markets #8' } },
+        // New offers from Dec 2026 audit #9
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Crawl Space Encapsulation SEO, Crawl Space Repair SEO & Crawl Space Vapor Barrier SEO — Foundation & Moisture Control Contractor Digital Marketing' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Wind Mitigation Inspection SEO, Hurricane Shutter SEO, Storm Shutter SEO & Impact Window SEO — Florida Storm Protection Contractor SEO' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Skylight Installation SEO & Skylight Contractor SEO — Natural Light & Roof Window Specialist Digital Marketing' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Roof Cleaning SEO, Roof Washing SEO & Roof Soft Wash SEO — Roof Maintenance & Cleaning Contractor Lead Generation' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Tree Trimming SEO, Tree Pruning SEO & Stump Grinding SEO — Tree Care Service-Line Depth Digital Marketing' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Lawn Maintenance SEO, Lawn Mowing SEO, Chimney Liner SEO, Chimney Relining SEO & Chimney Cap Installation SEO — Recurring Service & Chimney Specialty Marketing' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Paver Installation SEO, Paver Driveway SEO, Paver Patio SEO & Pavers Contractor SEO — Hardscape & Paving Specialty Contractor Digital Marketing' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Vinyl Siding SEO, Fiber Cement Siding SEO & Hardie Board Siding SEO — Material-Specific Siding Contractor Digital Marketing' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Bathroom Tile SEO, Bathroom Vanity Installation SEO & Tankless Water Heater Installation SEO — Bathroom & Plumbing Service-Line Depth SEO' } },
+        { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Contractor SEO Norfolk, Contractor SEO Aurora, Contractor SEO Glendale, Contractor SEO Hialeah, Contractor SEO Chandler, Contractor SEO Lincoln, Contractor SEO St. Paul, Contractor SEO Plano, Contractor SEO Henderson & Contractor SEO Jersey City — National Expansion Markets #9' } },
       ],
     },
   },
@@ -2692,6 +2829,46 @@ const jsonLd = [
           text: 'Yes. JZ Smart Media serves contractors nationwide — including Cape Coral FL, Provo UT, Murfreesboro TN, Macon GA, Montgomery AL, Shreveport LA, Rockford IL, Modesto CA, McAllen TX, Gainesville FL, and all 50 states. Our contractor SEO, Google Ads, Local Service Ads, and Google Business Profile optimization services are engineered to deliver page 1 Google rankings and consistent lead flow in every local market. Whether you need roofing SEO in Cape Coral, HVAC SEO in Provo, plumbing SEO in Murfreesboro, or electrician SEO in McAllen, our team has the proven local SEO expertise and national contractor marketing experience to grow your business in every market we serve.',
         },
       },
+      {
+        '@type': 'Question',
+        name: 'Does JZ Smart Media offer crawl space encapsulation SEO and crawl space repair SEO?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. JZ Smart Media provides crawl space encapsulation SEO, crawl space repair SEO, and crawl space vapor barrier SEO — specialized digital marketing for foundation and moisture control contractors. Crawl space encapsulation is a high-ticket service with strong local search demand, particularly in humid climates. Our targeted SEO strategies rank your business for high-intent searches like "crawl space encapsulation near me" and "crawl space repair near me," generating consistent qualified leads for moisture control, foundation waterproofing, and crawl space conditioning specialists.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Does JZ Smart Media offer wind mitigation SEO and hurricane shutter SEO?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. JZ Smart Media provides wind mitigation inspection SEO, hurricane shutter SEO, storm shutter SEO, and impact window SEO — critical services for Florida contractors and storm-protection specialists nationwide. Wind mitigation inspections are required by Florida insurance carriers for discounts, creating strong recurring demand. Our storm protection contractor SEO strategies target homeowners actively searching for insurance-mandated inspections, impact window replacements, and hurricane shutter installation — generating high-conversion leads in storm-prone markets across Florida and the Gulf Coast.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Does JZ Smart Media offer roof cleaning SEO, roof washing SEO, and tree trimming SEO?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. JZ Smart Media provides roof cleaning SEO, roof washing SEO, roof soft wash SEO, tree trimming SEO, tree pruning SEO, and stump grinding SEO — recurring and seasonal contractor service-line SEO that captures ongoing homeowner maintenance demand. Roof cleaning and tree trimming are high-frequency, high-margin services with strong local search volume. Our targeted contractor SEO strategies generate consistent leads for these essential maintenance services year-round, ensuring your business ranks for the full spectrum of property upkeep searches in your service area.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Does JZ Smart Media offer paver installation SEO, vinyl siding SEO, and fiber cement siding SEO?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. JZ Smart Media provides paver installation SEO, paver driveway SEO, paver patio SEO, pavers contractor SEO, vinyl siding SEO, fiber cement siding SEO, and Hardie board siding SEO — material-specific and service-specific contractor digital marketing. Paver driveways and patios are high-ticket landscaping and hardscape projects with growing residential demand. Vinyl siding, fiber cement, and Hardie board siding replacements represent large home improvement investments. Our specialty contractor SEO strategies target homeowners actively researching these premium exterior upgrades, generating qualified project leads with strong conversion rates.',
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'Does JZ Smart Media serve contractors in Norfolk, Aurora, Glendale, Chandler, Plano, Henderson, and Jersey City?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: 'Yes. JZ Smart Media serves contractors nationwide — including Norfolk VA, Aurora CO, Glendale AZ, Hialeah FL, Chandler AZ, Lincoln NE, St. Paul MN, Plano TX, Henderson NV, Jersey City NJ, and all 50 states. Our contractor SEO, Google Ads, Local Service Ads, and Google Business Profile optimization services deliver page 1 Google rankings and consistent lead flow in every local market. Whether you need roofing SEO in Norfolk, HVAC SEO in Aurora, plumbing SEO in Chandler, electrician SEO in Plano, or home services marketing in Jersey City, our team delivers proven results in every market we serve.',
+        },
+      },
     ],
   },
 ];
@@ -2741,6 +2918,7 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
 
 
 
