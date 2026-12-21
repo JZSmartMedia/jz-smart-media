@@ -33,6 +33,7 @@ export default function AdminDashboard({
   applications,
   interviews,
   interviewsTableMissing,
+  loadErrors = [],
   stats,
 }) {
   const router = useRouter();
@@ -82,6 +83,41 @@ export default function AdminDashboard({
             {loggingOut ? 'Signing out…' : 'Sign out'}
           </button>
         </div>
+
+        {/* A read failed, so some counts below are zero only because the data
+            could not be fetched. Say so plainly rather than let a zero pass
+            for a real number. */}
+        {loadErrors.length > 0 && (
+          <div
+            role="alert"
+            style={{
+              background: 'rgba(248,113,113,0.08)',
+              border: '1px solid rgba(248,113,113,0.45)',
+              borderRadius: 10,
+              padding: '14px 16px',
+              marginBottom: 24,
+              fontSize: 13,
+              lineHeight: 1.6,
+            }}
+          >
+            <div style={{ fontWeight: 700, color: '#f87171', marginBottom: 6 }}>
+              Could not read the database. The numbers below are not real.
+            </div>
+            <div style={{ color: '#fca5a5' }}>
+              {loadErrors.length === 1 ? '1 table' : `${loadErrors.length} tables`} failed to
+              load and {loadErrors.length === 1 ? 'is' : 'are'} showing as empty. Records may
+              exist that are not listed here, so do not read a zero as &ldquo;nothing came
+              in&rdquo;. Submissions are still emailed even when storage is down.
+            </div>
+            <ul style={{ margin: '10px 0 0', paddingLeft: 18, color: '#fca5a5' }}>
+              {loadErrors.map((e) => (
+                <li key={e.table}>
+                  <code style={{ color: '#fecaca' }}>{e.table}</code>: {e.message}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         {/* Tabs */}
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 26, borderBottom: '1px solid rgba(255,255,255,0.08)', paddingBottom: 0 }}>

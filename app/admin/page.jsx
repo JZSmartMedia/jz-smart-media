@@ -54,6 +54,17 @@ export default async function AdminPage({ searchParams }) {
     console.error('[admin] interview_requests:', interviewsRes.error.message);
   }
 
+  // A failed read used to be indistinguishable from an empty table: `?? []`
+  // turns both into a confident zero. Collect the failures so the dashboard
+  // can say so out loud instead of quietly reporting no records.
+  const loadErrors = [
+    ['leads', leadsRes.error],
+    ['applications', appsRes.error],
+    ...(interviewsTableMissing ? [] : [['interview_requests', interviewsRes.error]]),
+  ]
+    .filter(([, err]) => err)
+    .map(([table, err]) => ({ table, message: err.message }));
+
   const now = Date.now();
   const within7d = (r) => now - new Date(r.created_at).getTime() < 7 * 864e5;
   const countBy = (rows, fn) => rows.filter(fn).length;
@@ -98,6 +109,7 @@ export default async function AdminPage({ searchParams }) {
       applications={applications}
       interviews={interviews}
       interviewsTableMissing={interviewsTableMissing}
+      loadErrors={loadErrors}
       stats={stats}
     />
   );
