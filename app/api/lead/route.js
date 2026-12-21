@@ -2,7 +2,7 @@ import supabase from '@/lib/supabase';
 
 // Everyone who gets notified when a homepage / V2 lead comes in.
 const NOTIFY_TO = [
-  'ads@jzsmartmedia.com',
+  'office@jzsmartmedia.com',
   'yarden@jzsmartmedia.com',
   'assistant@jzsmartmedia.com',
 ];
