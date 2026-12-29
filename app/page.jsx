@@ -101,6 +101,18 @@ const TRUST = [
   { icon: Globe, title: 'Miami, serving nationwide', sub: 'Local specialists, US-wide' },
 ];
 
+const APP_POINTS = [
+  ['instant-lead-alerts', 'Instant lead alerts', 'Know the moment a call, form or message comes in.'],
+  ['live-return', 'Live return on spend', 'Ad spend and booked revenue, side by side.'],
+  ['reports-by-source', 'Reports by source', 'Google Ads, Local Services, your website and more.'],
+];
+
+const APP_PHONES = [
+  ['phone-01-dashboard', 'JZ Leads dashboard with leads waiting on an outcome', 'left'],
+  ['phone-05-lead-overview', 'JZ Leads lead page asking if the lead turned into a job', 'right'],
+  ['phone-03-leads', 'JZ Leads list with sources and statuses', 'center'],
+];
+
 const SERVICES = [
   {
     icon: BarChart3,
@@ -322,6 +334,15 @@ export default function HomePage() {
         <header className="v2p-hero">
           <div className="wrap v2p-hero-grid">
             <div>
+              {/* Plain links to /revenue-os on purpose: that page has its own styles and
+                  script, so it should always open as a full page load. */}
+              <Reveal variant="up" delay={0}>
+                <a className="v2p-app-pill" href="/revenue-os">
+                  <b>New</b>
+                  <span>See every lead and its return in our app</span>
+                  <i className="arrow" aria-hidden="true">→</i>
+                </a>
+              </Reveal>
               <Reveal variant="up" delay={0}>
                 <p className="eyebrow">Home service growth specialists</p>
               </Reveal>
@@ -420,6 +441,49 @@ export default function HomePage() {
                 That means your ads, local presence, call tracking and follow-up cannot live in
                 separate silos. We connect them around the number that matters: booked revenue.
               </p>
+            </Reveal>
+          </div>
+        </section>
+
+        {/* ── The app ────────────────────────────────────────────────────── */}
+        <section className="v2p-section v2p-app" id="app">
+          <div className="wrap v2p-app-grid">
+            <Reveal variant="left">
+              <p className="eyebrow">The JZ Leads app</p>
+              <h2>Know which ads pay you back, from your phone.</h2>
+              <p className="v2p-app-lead">
+                Every call, form and message lands in one app. Mark what each job was worth and see
+                what you spent, what came back and which source earned it.
+              </p>
+              <ul className="v2p-app-points">
+                {APP_POINTS.map(([icon, title, sub]) => (
+                  <li key={title}>
+                    <Image src={`/revenue-os/img/icon-${icon}.webp`} alt="" width={160} height={160} sizes="52px" />
+                    <div><b>{title}</b><span>{sub}</span></div>
+                  </li>
+                ))}
+              </ul>
+              <div className="v2p-app-actions">
+                <a className="btn btn-primary" href="/revenue-os">
+                  Explore the app <span className="arrow" aria-hidden="true">→</span>
+                </a>
+                <a
+                  className="btn btn-secondary"
+                  href="https://apps.apple.com/us/app/jz-smart-media/id6838912138"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Download for iPhone
+                </a>
+              </div>
+            </Reveal>
+            <Reveal variant="right" delay={120}>
+              <a className="v2p-app-phones" href="/revenue-os" aria-label="Explore the JZ Leads app">
+                {APP_PHONES.map(([src, alt, pos]) => (
+                  <Image key={src} className={pos} src={`/revenue-os/img/${src}.webp`} alt={alt}
+                    width={640} height={1311} sizes="(max-width: 960px) 50vw, 280px" />
+                ))}
+              </a>
             </Reveal>
           </div>
         </section>
@@ -800,6 +864,7 @@ export default function HomePage() {
             <div className="footer-links">
               <a href="#services">Services</a>
               <a href="#work">Our Work</a>
+              <a href="/revenue-os">JZ Leads App</a>
               <a href="#audit">Contact</a>
               <Link href="/schedule">Schedule</Link>
               <Link href="/careers">Careers</Link>

@@ -1,0 +1,68 @@
+/* App screenshots and 3D icons. The original page styles are in styles.css. */
+.jzl .jzl-i3d{display:block;flex:none;height:auto;object-fit:contain}
+.jzl .jzl-i-node{width:42px}
+.jzl .jzl-i-out{width:52px;margin-bottom:6px}
+.jzl .jzl-i-nt{width:46px}
+.jzl .jzl-i-feat{width:76px;margin:0 0 18px -4px;transition:transform .25s}
+.jzl .jzl-f:hover .jzl-i-feat{transform:translateY(-4px)}
+.jzl .jzl-flow-srcs .jzl-node{padding:12px}
+
+.jzl .jzl-trio{position:relative;width:100%;max-width:430px;margin:0 auto;aspect-ratio:430/470}
+.jzl .jzl-trio img{position:absolute;height:auto;filter:drop-shadow(0 26px 40px rgba(0,0,0,.5))}
+.jzl .jzl-trio .jzl-t-c{width:51%;left:24.5%;top:0}
+.jzl .jzl-trio .jzl-t-l,.jzl .jzl-trio .jzl-t-r{width:42%;top:11%}
+.jzl .jzl-trio .jzl-t-l{left:0}
+.jzl .jzl-trio .jzl-t-r{right:0}
+
+.jzl .jzl-tour-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.jzl .jzl-tour-nav{display:flex;gap:10px;flex:none}
+.jzl .jzl-tour-nav button{width:46px;height:46px;padding:0;border-radius:50%;border:1.5px solid var(--line);background:var(--card);color:var(--second);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:border-color .15s,opacity .15s}
+.jzl .jzl-tour-nav button:hover{border-color:var(--main)}
+.jzl .jzl-tour-nav button:disabled{opacity:.35;cursor:default;border-color:var(--line)}
+.jzl .jzl-tour-track{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 72px)/4);gap:24px;margin-top:44px;padding-bottom:6px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
+.jzl .jzl-tour-track::-webkit-scrollbar{display:none}
+.jzl .jzl-shot{margin:0;scroll-snap-align:start}
+.jzl .jzl-shot img{display:block;width:100%;height:auto}
+.jzl .jzl-shot figcaption{padding:20px 6px 0}
+.jzl .jzl-shot b{display:block;font-family:var(--display);font-weight:400;font-size:21px;line-height:1.2}
+.jzl .jzl-shot figcaption span{display:block;margin-top:8px;font-size:14.5px;line-height:1.6;color:var(--muted)}
+@container jzl (max-width:980px){.jzl .jzl-tour-track{grid-auto-columns:calc((100% - 48px)/3)}}
+@container jzl (max-width:760px){.jzl .jzl-tour-track{grid-auto-columns:min(66%,260px);gap:18px;margin-top:32px}.jzl .jzl-tour-nav{display:none}}
+
+/* The connector line shares its jzl-b2 class with a background glow, which pushed it 220px left. */
+.jzl .jzl-bus.jzl-b2{top:0;left:0;background:var(--line2);animation:none}
+
+/* Source cards: period chart */
+.jzl .jzl-period-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.jzl .jzl-period-top b{font-size:16px;font-weight:600}
+.jzl .jzl-period select{height:34px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--second);font:500 13px var(--sans);cursor:pointer;color-scheme:dark}
+.jzl .jzl-period-title{margin-top:18px;font-size:13.5px;color:var(--muted)}
+.jzl .jzl-period-val{margin-top:4px;font-family:var(--display);font-size:42px;line-height:1.1}
+.jzl .jzl-period-plot{position:relative;height:150px;margin-top:34px;touch-action:pan-y}
+.jzl .jzl-period-plot svg{display:block;width:100%;height:100%;overflow:visible}
+.jzl .jzl-period-grid{fill:none;stroke:var(--line);stroke-dasharray:3 5;vector-effect:non-scaling-stroke}
+.jzl .jzl-period-line{fill:none;stroke:var(--sc);stroke-width:2.5;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.jzl .jzl-period-dot{position:absolute;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%;background:var(--sc);box-shadow:0 0 0 4px var(--card2),0 0 16px 4px var(--sc);pointer-events:none}
+.jzl .jzl-period-tip{position:absolute;top:-30px;transform:translateX(-50%);padding:4px 10px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-size:12px;font-weight:600;white-space:nowrap;pointer-events:none}
+.jzl .jzl-period-plot.jzl-on .jzl-period-tip{border-color:var(--sc)}
+.jzl .jzl-period-note{margin-top:14px;font-size:13px;color:var(--muted)}
+
+/* Demo form */
+.jzl .jzl-final .jzl-cta-card{max-width:680px}
+.jzl .jzl-demo{text-align:left}
+.jzl .jzl-demo-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.jzl .jzl-fld{display:grid;gap:6px;min-width:0}
+.jzl .jzl-full{grid-column:1/-1}
+.jzl .jzl-fld label{font-size:13px;color:var(--muted)}
+.jzl .jzl-fld input,.jzl .jzl-fld select,.jzl .jzl-fld textarea{width:100%;min-height:48px;margin:0;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--ground);color:var(--second);font:400 16px var(--sans);color-scheme:dark}
+.jzl .jzl-fld textarea{min-height:88px;resize:vertical}
+.jzl .jzl-fld ::placeholder{color:var(--faint)}
+.jzl .jzl-demo .jzl-btn{width:100%;height:50px;margin-top:18px;justify-content:center}
+.jzl .jzl-demo .jzl-btn:disabled{opacity:.65;cursor:default}
+.jzl .jzl-demo-legal{margin-top:12px;font-size:12.5px;color:var(--faint);text-align:center}
+.jzl .jzl-demo-legal a{color:var(--main);text-decoration:underline}
+.jzl .jzl-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.jzl .jzl-demo[hidden]{display:none}
+.jzl .jzl-thanks:empty{display:none}
+.jzl .jzl-thanks.jzl-err{color:#FFB3AE}
+@container jzl (max-width:560px){.jzl .jzl-demo-grid{grid-template-columns:1fr}}
