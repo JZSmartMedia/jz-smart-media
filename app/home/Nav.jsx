@@ -19,6 +19,9 @@ export default function PremiumNav() {
         {LINKS.map(([href, label]) => (
           <a key={href} href={href} onClick={() => setOpen(false)}>{label}</a>
         ))}
+        <a className="nav-app" href="/revenue-os" onClick={() => setOpen(false)}>
+          Our App <span className="nav-new">New</span>
+        </a>
       </div>
 
       <div className="nav-actions">
